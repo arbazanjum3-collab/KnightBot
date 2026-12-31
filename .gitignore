@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.env*
+*.pgn
+*.bin
+!public/policy.bin
+*.keras
+.venv/
+__pycache__/
+.vercel/
